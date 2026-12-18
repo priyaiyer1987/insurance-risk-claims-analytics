@@ -54,13 +54,17 @@ The project also demonstrates the integration of Claude Code with Power BI Deskt
 
 ## Dashboard Preview
 
-Dashboard screenshot will be added here.
+![Insurance Risk and Claims Dashboard](Screenshots/Dashboard.png)
 
 ## AI & MCP Integration
 
-Successfully integrated Claude Code with a local Power BI Desktop semantic model using Microsoft's Power BI MCP server.
+## MCP Connection Evidence
 
-The integration was configured in read-only mode to support controlled analysis without modifying the existing semantic model.
+![Successful MCP Connection](Screenshots/mcp-connection.png)
+
+## AI-Assisted KPI Validation Evidence
+
+![Claude MCP Validation](Screenshots/mcp-validation.png)
 
 ### Implementation Workflow
 
@@ -118,3 +122,4 @@ I am currently exploring how AI can enhance business analysis, data analytics, s
 **Project:** Independent Professional Portfolio
 
 **Status:** Ongoing Learning & Development
+
