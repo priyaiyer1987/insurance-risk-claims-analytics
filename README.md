@@ -58,7 +58,7 @@ The project also demonstrates the integration of Claude Code with Power BI Deskt
 
 ## AI & MCP Integration
 
-## MCP Connection Evidence
+## MCP-Assisted Semantic Model Analysis
 
 ![Successful MCP Connection](Screenshots/mcp-connection.png)
 
